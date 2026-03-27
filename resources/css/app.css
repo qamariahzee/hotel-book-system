@@ -1,0 +1,16 @@
+
+:root {
+    --primary-blue: #2563eb;
+    --dark-blue: #1e3a8a;
+    --light-bg: #eff6ff;
+    --text-color: #1f2937;
+}
+
+body {
+    font-family:
+        "Inter",
+        system-ui,
+        -apple-system,
+        sans-serif;
+    color: var(--text-color);
+}
